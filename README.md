@@ -36,7 +36,7 @@
 | 🖼️ **[CIFAR-10 Image Classifier](https://github.com/jaroslav200720072007-beep/cifar10-image-classification-pytorch)** | PyTorch, torchvision | Мультикласова класифікація зображень на CIFAR-10 повнозв'язною нейромережею (MLP). |
 | 🤗 **[NLP Text Classification (DistilBERT)](https://github.com/jaroslav200720072007-beep/NLP-Text-Classification)** | Python, PyTorch, Hugging Face Transformers | Аналіз тональності відгуків IMDB: дотренування (fine-tuning) трансформера DistilBERT за допомогою Hugging Face Transformers та PyTorch[cite: 2]. |
 | 💬 **[NLP TF-IDF Sentiment Classifier](https://github.com/jaroslav200720072007-beep/nlp-tfidf-sentiment-classifier)** | Python, Scikit-Learn, Pandas | Бінарна класифікація тональності відгуків на базі TF-IDF (`ngram_range=(1, 2)`) та Logistic Regression з оцінкою Accuracy і F1-score. |
-| 🎓 **[Fine-Tuning LLM (QLoRA)](https://github.com/jaroslav200720072007-beep/fine-tuning-llm-qlora)** | Python, PyTorch, Transformers, PEFT, bitsandbytes, Datasets | Донавчання `Qwen2.5-3B-Instruct` методом QLoRA (4-bit NF4) для парсингу заявок на курси з українського тексту у структурований JSON. |
+| 🎓 **[Fine-Tuning LLM (QLoRA)](https://github.com/jaroslav200720072007-beep/fine-tuning-llm-qlora)** | Python, PyTorch, Transformers, PEFT, bitsandbytes, Datasets | Fine-Tuning LLM `Qwen2.5-3B-Instruct` методом QLoRA (4-bit NF4) для парсингу заявок на курси з українського тексту у структурований JSON. |
 | 📄 **[Quotes Scraper](https://github.com/jaroslav200720072007-beep/quotes-scraper)** | Python, requests, BeautifulSoup, CSV | Скрейпінг цитат з `quotes.toscrape.com` за допомогою Python (`requests` + `BeautifulSoup`) та збереження у CSV. |
 
 ---
