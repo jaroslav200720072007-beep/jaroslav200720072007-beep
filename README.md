@@ -20,7 +20,7 @@
 ---
 
 ## 🤖 Machine Learning & Deep Learning
-Проєкти з класифікації, регресії, кластеризації, обробки природної мови (NLP), глибокого навчання (PyTorch) та fine-tuning LLM.
+Проєкти з класифікації, регресії, кластеризації, комп'ютерного зору (YOLO), обробки природної мови (NLP), глибокого навчання (PyTorch) та fine-tuning LLM.
 
 | Проєкт | Стек технологій | Короткий опис |
 | :--- | :--- | :--- |
@@ -34,7 +34,8 @@
 | 🧠 **[PyTorch Neural Networks](https://github.com/jaroslav200720072007-beep/pytorch_neural_networks)** | PyTorch, Python | Реалізація нейронних мереж, кастомних циклів навчання (training loops) та оптимізаторів. |
 | 🩺 **[Medical Costs Prediction](https://github.com/jaroslav200720072007-beep/medical-costs-prediction-pytorch)** | PyTorch, Python, Pandas | Регресія на PyTorch: прогнозування медичних витрат, масштабування даних та Adam оптимізація. |
 | 🖼️ **[CIFAR-10 Image Classifier](https://github.com/jaroslav200720072007-beep/cifar10-image-classification-pytorch)** | PyTorch, torchvision | Мультикласова класифікація зображень на CIFAR-10 повнозв'язною нейромережею (MLP). |
-| 🤗 **[NLP Text Classification (DistilBERT)](https://github.com/jaroslav200720072007-beep/NLP-Text-Classification)** | Python, PyTorch, Hugging Face Transformers | Аналіз тональності відгуків IMDB: дотренування (fine-tuning) трансформера DistilBERT за допомогою Hugging Face Transformers та PyTorch[cite: 2]. |
+| 🚗 **[Vehicle Detection (YOLO11n)](https://github.com/jaroslav200720072007-beep/vehicle-detection-yolo11)** | Python, Ultralytics YOLO11, Label Studio, Google Colab | Детекція транспортних засобів на кастомному датасеті (розмітка в Label Studio у форматі YOLO, підготовка вибірок та навчання моделі YOLO11n у Colab). |
+| 🤗 **[NLP Text Classification (DistilBERT)](https://github.com/jaroslav200720072007-beep/NLP-Text-Classification)** | Python, PyTorch, Hugging Face Transformers | Аналіз тональності відгуків IMDB: дотренування (fine-tuning) трансформера DistilBERT за допомогою Hugging Face Transformers та PyTorch. |
 | 💬 **[NLP TF-IDF Sentiment Classifier](https://github.com/jaroslav200720072007-beep/nlp-tfidf-sentiment-classifier)** | Python, Scikit-Learn, Pandas | Бінарна класифікація тональності відгуків на базі TF-IDF (`ngram_range=(1, 2)`) та Logistic Regression з оцінкою Accuracy і F1-score. |
 | 🎓 **[Fine-Tuning LLM (QLoRA)](https://github.com/jaroslav200720072007-beep/fine-tuning-llm-qlora)** | Python, PyTorch, Transformers, PEFT, bitsandbytes, Datasets | Fine-Tuning LLM `Qwen2.5-3B-Instruct` методом QLoRA (4-bit NF4) для структурованої генерації заявок на курси з українського тексту у структурований JSON. |
 | 📄 **[Quotes Scraper](https://github.com/jaroslav200720072007-beep/quotes-scraper)** | Python, requests, BeautifulSoup, CSV | Скрейпінг цитат з `quotes.toscrape.com` за допомогою Python (`requests` + `BeautifulSoup`) та збереження у CSV. |
